@@ -1,0 +1,12 @@
+build/
+__pycache__/
+*.safetensors
+vocab.json
+merges.txt
+gpt2s-linux/gpt2
+qwen3s-linux/qwen3
+nemotron-s-linux/nemotron
+bench/bw
+.venv/
+logs/
+models/

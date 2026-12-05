@@ -1,0 +1,13 @@
+./nemotron -i -t 0 -n 24 -j 10 -q8  vs  HF fp32 CPU cache-free greedy (base)
+'The capital of France is'
+  prompt 6 tok, match 11/24 (diverges at 11), position-wise 11/24   [nemotron.s] 6 prompt + 24 generated tokens, 13.0 tok/s (prefill 11.7 tok/s, load 2 s, 7919 MB of matrices/token, THP hint ok)
+  at step 11: HF top-2 [4098, 5216] logits [16.6373, 16.446] gap 0.1913; asm chose 5216 (HF logit 16.4460, 0.1913 below HF's choice)
+'Alan Turing theorized that computers would one day become'
+  prompt 11 tok, match 0/24 (diverges at 0), position-wise 0/24   [nemotron.s] 11 prompt + 24 generated tokens, 12.9 tok/s (prefill 12.1 tok/s, load 2 s, 7919 MB of matrices/token, THP hint ok)
+  at step 0: HF top-2 [1878, 40822] logits [16.5916, 16.5545] gap 0.0371; asm chose 40822 (HF logit 16.5545, 0.0371 below HF's choice)
+'def fibonacci(n):\n    """Return the n-th Fibonacci number."""\n'
+  prompt 16 tok, match 24/24 (EXACT), position-wise 24/24   [nemotron.s] 16 prompt + 24 generated tokens, 12.9 tok/s (prefill 12.2 tok/s, load 2 s, 7919 MB of matrices/token, THP hint ok)
+'Here is a list of prime numbers: 2, 3, 5, 7,'
+  prompt 21 tok, match 24/24 (EXACT), position-wise 24/24   [nemotron.s] 21 prompt + 24 generated tokens, 13.5 tok/s (prefill 13.1 tok/s, load 2 s, 7919 MB of matrices/token, THP hint ok)
+
+TOTAL: 59/96 tokens before first divergence

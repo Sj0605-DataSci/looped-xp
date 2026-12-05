@@ -1,0 +1,168 @@
+{
+  "model": "models/Nemotron-Nano-9B-v2-Base",
+  "n_layers": 56,
+  "arms": {
+    "mid": {
+      "layers": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "alpha": 0.5,
+      "k": 2
+    },
+    "early": {
+      "layers": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "alpha": 0.5,
+      "k": 2
+    }
+  },
+  "tasks": {
+    "piqa": {
+      "n": 1838,
+      "arms": {
+        "baseline": {
+          "seconds": 300.05155200199806,
+          "correct": {
+            "acc": 1474,
+            "acc_norm": 1480
+          }
+        },
+        "mid": {
+          "seconds": 333.4760131340008,
+          "correct": {
+            "acc": 1476,
+            "acc_norm": 1474
+          },
+          "vs_baseline": {
+            "acc": {
+              "wrong_to_right": 14,
+              "right_to_wrong": 12,
+              "delta_pp": 0.1088139281828074,
+              "ci95_pp": [
+                -0.4352557127312296,
+                0.6528835690968444
+              ]
+            },
+            "acc_norm": {
+              "wrong_to_right": 7,
+              "right_to_wrong": 13,
+              "delta_pp": -0.3264417845484222,
+              "ci95_pp": [
+                -0.8161044613710555,
+                0.1632208922742111
+              ]
+            }
+          }
+        },
+        "early": {
+          "seconds": 342.843317963001,
+          "correct": {
+            "acc": 1478,
+            "acc_norm": 1499
+          },
+          "vs_baseline": {
+            "acc": {
+              "wrong_to_right": 33,
+              "right_to_wrong": 29,
+              "delta_pp": 0.2176278563656148,
+              "ci95_pp": [
+                -0.5984766050054406,
+                1.0337323177366702
+              ]
+            },
+            "acc_norm": {
+              "wrong_to_right": 41,
+              "right_to_wrong": 22,
+              "delta_pp": 1.0337323177366704,
+              "ci95_pp": [
+                0.2176278563656148,
+                1.9042437431991295
+              ]
+            }
+          }
+        }
+      }
+    },
+    "hellaswag": {
+      "n": 2000,
+      "arms": {
+        "baseline": {
+          "seconds": 841.3773516139954,
+          "correct": {
+            "acc": 1134,
+            "acc_norm": 1546
+          }
+        },
+        "mid": {
+          "seconds": 938.6230532879999,
+          "correct": {
+            "acc": 1135,
+            "acc_norm": 1541
+          },
+          "vs_baseline": {
+            "acc": {
+              "wrong_to_right": 8,
+              "right_to_wrong": 7,
+              "delta_pp": 0.05,
+              "ci95_pp": [
+                -0.35000000000000003,
+                0.45
+              ]
+            },
+            "acc_norm": {
+              "wrong_to_right": 11,
+              "right_to_wrong": 16,
+              "delta_pp": -0.25,
+              "ci95_pp": [
+                -0.75,
+                0.25
+              ]
+            }
+          }
+        },
+        "early": {
+          "seconds": 960.604480095004,
+          "correct": {
+            "acc": 1160,
+            "acc_norm": 1576
+          },
+          "vs_baseline": {
+            "acc": {
+              "wrong_to_right": 42,
+              "right_to_wrong": 16,
+              "delta_pp": 1.3,
+              "ci95_pp": [
+                0.55,
+                2.0500000000000003
+              ]
+            },
+            "acc_norm": {
+              "wrong_to_right": 52,
+              "right_to_wrong": 22,
+              "delta_pp": 1.5,
+              "ci95_pp": [
+                0.65,
+                2.35
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

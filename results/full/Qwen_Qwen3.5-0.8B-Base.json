@@ -1,0 +1,272 @@
+{
+  "model": "Qwen/Qwen3.5-0.8B-Base",
+  "layers": [
+    10,
+    11,
+    12
+  ],
+  "n_layers": 24,
+  "tasks": {
+    "arc_challenge": {
+      "n": 1172,
+      "arms": {
+        "baseline": {
+          "correct": {
+            "acc": 449,
+            "acc_norm": 472
+          },
+          "seconds": 31.80703477599991
+        },
+        "damped_euler": {
+          "correct": {
+            "acc": 451,
+            "acc_norm": 477
+          },
+          "seconds": 35.00512449200005
+        },
+        "heavy_ball": {
+          "correct": {
+            "acc": 462,
+            "acc_norm": 477
+          },
+          "seconds": 34.780222717000015
+        }
+      },
+      "paired": {
+        "damped_euler_vs_baseline": {
+          "acc": {
+            "wrong_to_right": 13,
+            "right_to_wrong": 11,
+            "delta_pp": 0.17064846416382254,
+            "ci95_pp": [
+              -0.6825938566552902,
+              1.0238907849829353
+            ]
+          },
+          "acc_norm": {
+            "wrong_to_right": 16,
+            "right_to_wrong": 11,
+            "delta_pp": 0.42662116040955633,
+            "ci95_pp": [
+              -0.42662116040955633,
+              1.279863481228669
+            ]
+          }
+        },
+        "heavy_ball_vs_baseline": {
+          "acc": {
+            "wrong_to_right": 21,
+            "right_to_wrong": 8,
+            "delta_pp": 1.1092150170648465,
+            "ci95_pp": [
+              0.2559726962457338,
+              2.0477815699658706
+            ]
+          },
+          "acc_norm": {
+            "wrong_to_right": 15,
+            "right_to_wrong": 10,
+            "delta_pp": 0.42662116040955633,
+            "ci95_pp": [
+              -0.42662116040955633,
+              1.279863481228669
+            ]
+          }
+        },
+        "heavy_ball_vs_damped_euler": {
+          "acc": {
+            "wrong_to_right": 21,
+            "right_to_wrong": 10,
+            "delta_pp": 0.938566552901024,
+            "ci95_pp": [
+              0.0,
+              1.877133105802048
+            ]
+          },
+          "acc_norm": {
+            "wrong_to_right": 12,
+            "right_to_wrong": 12,
+            "delta_pp": 0.0,
+            "ci95_pp": [
+              -0.8532423208191127,
+              0.8532423208191127
+            ]
+          }
+        }
+      }
+    },
+    "arc_challenge_fresh": {
+      "n": 916,
+      "arms": {
+        "baseline": {
+          "correct": {
+            "acc": 353,
+            "acc_norm": 372
+          }
+        },
+        "damped_euler": {
+          "correct": {
+            "acc": 351,
+            "acc_norm": 374
+          }
+        },
+        "heavy_ball": {
+          "correct": {
+            "acc": 362,
+            "acc_norm": 376
+          }
+        }
+      },
+      "paired": {
+        "damped_euler_vs_baseline": {
+          "acc": {
+            "wrong_to_right": 7,
+            "right_to_wrong": 9,
+            "delta_pp": -0.21834061135371177,
+            "ci95_pp": [
+              -1.091703056768559,
+              0.6550218340611353
+            ]
+          },
+          "acc_norm": {
+            "wrong_to_right": 11,
+            "right_to_wrong": 9,
+            "delta_pp": 0.21834061135371177,
+            "ci95_pp": [
+              -0.7641921397379913,
+              1.2008733624454149
+            ]
+          }
+        },
+        "heavy_ball_vs_baseline": {
+          "acc": {
+            "wrong_to_right": 16,
+            "right_to_wrong": 7,
+            "delta_pp": 0.9825327510917031,
+            "ci95_pp": [
+              0.0,
+              2.074235807860262
+            ]
+          },
+          "acc_norm": {
+            "wrong_to_right": 11,
+            "right_to_wrong": 7,
+            "delta_pp": 0.43668122270742354,
+            "ci95_pp": [
+              -0.4366812227074236,
+              1.3100436681222707
+            ]
+          }
+        },
+        "heavy_ball_vs_damped_euler": {
+          "acc": {
+            "wrong_to_right": 17,
+            "right_to_wrong": 6,
+            "delta_pp": 1.2008733624454149,
+            "ci95_pp": [
+              0.2183406113537118,
+              2.2925764192139737
+            ]
+          },
+          "acc_norm": {
+            "wrong_to_right": 10,
+            "right_to_wrong": 8,
+            "delta_pp": 0.21834061135371177,
+            "ci95_pp": [
+              -0.6550218340611353,
+              1.091703056768559
+            ]
+          }
+        }
+      }
+    },
+    "arc_easy": {
+      "n": 2376,
+      "arms": {
+        "baseline": {
+          "correct": {
+            "acc": 1677,
+            "acc_norm": 1604
+          },
+          "seconds": 55.73737763899999
+        },
+        "damped_euler": {
+          "correct": {
+            "acc": 1688,
+            "acc_norm": 1613
+          },
+          "seconds": 61.093025155000305
+        },
+        "heavy_ball": {
+          "correct": {
+            "acc": 1688,
+            "acc_norm": 1604
+          },
+          "seconds": 61.37898321600005
+        }
+      },
+      "paired": {
+        "damped_euler_vs_baseline": {
+          "acc": {
+            "wrong_to_right": 28,
+            "right_to_wrong": 17,
+            "delta_pp": 0.4629629629629629,
+            "ci95_pp": [
+              -0.08417508417508418,
+              1.0101010101010102
+            ]
+          },
+          "acc_norm": {
+            "wrong_to_right": 32,
+            "right_to_wrong": 23,
+            "delta_pp": 0.3787878787878788,
+            "ci95_pp": [
+              -0.21043771043771045,
+              0.9680134680134681
+            ]
+          }
+        },
+        "heavy_ball_vs_baseline": {
+          "acc": {
+            "wrong_to_right": 33,
+            "right_to_wrong": 22,
+            "delta_pp": 0.4629629629629629,
+            "ci95_pp": [
+              -0.12626262626262627,
+              1.0942760942760943
+            ]
+          },
+          "acc_norm": {
+            "wrong_to_right": 33,
+            "right_to_wrong": 33,
+            "delta_pp": 0.0,
+            "ci95_pp": [
+              -0.6734006734006734,
+              0.6734006734006734
+            ]
+          }
+        },
+        "heavy_ball_vs_damped_euler": {
+          "acc": {
+            "wrong_to_right": 27,
+            "right_to_wrong": 27,
+            "delta_pp": 0.0,
+            "ci95_pp": [
+              -0.5892255892255893,
+              0.5892255892255893
+            ]
+          },
+          "acc_norm": {
+            "wrong_to_right": 25,
+            "right_to_wrong": 34,
+            "delta_pp": -0.3787878787878788,
+            "ci95_pp": [
+              -1.0101010101010102,
+              0.25252525252525254
+            ]
+          }
+        }
+      }
+    }
+  }
+}

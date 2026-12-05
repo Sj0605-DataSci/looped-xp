@@ -1,0 +1,100 @@
+{
+  "model": "Qwen/Qwen3-0.6B-Base",
+  "layers": [
+    12,
+    13,
+    14,
+    15
+  ],
+  "n_layers": 28,
+  "tasks": {
+    "arc_challenge": {
+      "n": 256,
+      "arms": {
+        "baseline": {
+          "correct": {
+            "acc": 79,
+            "acc_norm": 97
+          },
+          "seconds": 2.8215636049999375
+        },
+        "damped_euler": {
+          "correct": {
+            "acc": 82,
+            "acc_norm": 95
+          },
+          "seconds": 2.9496719329999905
+        },
+        "heavy_ball": {
+          "correct": {
+            "acc": 81,
+            "acc_norm": 94
+          },
+          "seconds": 2.9441110570001
+        }
+      },
+      "paired": {
+        "damped_euler_vs_baseline": {
+          "acc": {
+            "wrong_to_right": 8,
+            "right_to_wrong": 5,
+            "delta_pp": 1.171875,
+            "ci95_pp": [
+              -1.5625,
+              3.90625
+            ]
+          },
+          "acc_norm": {
+            "wrong_to_right": 8,
+            "right_to_wrong": 10,
+            "delta_pp": -0.78125,
+            "ci95_pp": [
+              -3.90625,
+              2.34375
+            ]
+          }
+        },
+        "heavy_ball_vs_baseline": {
+          "acc": {
+            "wrong_to_right": 9,
+            "right_to_wrong": 7,
+            "delta_pp": 0.78125,
+            "ci95_pp": [
+              -2.34375,
+              3.90625
+            ]
+          },
+          "acc_norm": {
+            "wrong_to_right": 4,
+            "right_to_wrong": 7,
+            "delta_pp": -1.171875,
+            "ci95_pp": [
+              -3.90625,
+              1.171875
+            ]
+          }
+        },
+        "heavy_ball_vs_damped_euler": {
+          "acc": {
+            "wrong_to_right": 7,
+            "right_to_wrong": 8,
+            "delta_pp": -0.390625,
+            "ci95_pp": [
+              -3.515625,
+              2.734375
+            ]
+          },
+          "acc_norm": {
+            "wrong_to_right": 7,
+            "right_to_wrong": 8,
+            "delta_pp": -0.390625,
+            "ci95_pp": [
+              -3.515625,
+              2.734375
+            ]
+          }
+        }
+      }
+    }
+  }
+}
